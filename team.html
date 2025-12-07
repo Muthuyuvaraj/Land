@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =======================
+       PRIMARY SEO — TEAM PAGE
+  ======================= -->
+  <title>Our Team | Surveyors, Drone Pilots & Geospatial Experts | Cartospatial</title>
+
+  <meta name="description" content="Meet the expert team at Cartospatial Technologies — professional land surveyors, certified drone pilots, LiDAR specialists, GIS analysts, and geospatial engineers delivering high-precision mapping and surveying solutions across Tamil Nadu and India." />
+
+  <meta name="keywords" content="cartospatial team, survey team, drone pilots India, LiDAR specialists, GIS experts, DGPS professionals, land survey engineers, geospatial team Tamil Nadu" />
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.cartospatial.example/team.html" />
+
+  <!-- =======================
+       OPEN GRAPH / SOCIAL
+  ======================= -->
+  <meta property="og:title" content="Meet Our Professional Surveying & Geospatial Team | Cartospatial" />
+  <meta property="og:description" content="A dedicated team of experienced surveyors, drone operators, GIS analysts and LiDAR technicians delivering precision mapping for infrastructure, development and engineering projects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.cartospatial.example/team.html" />
+  <meta property="og:image" content="https://www.cartospatial.example/assets/team-og.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Expert Land Surveying & Drone Mapping Team | Cartospatial">
+  <meta name="twitter:description" content="Get to know the Cartospatial team — skilled surveyors, drone pilots, LiDAR & GIS experts powering advanced geospatial solutions.">
+  <meta name="twitter:image" content="https://www.cartospatial.example/assets/team-og.jpg">
+
+  <!-- =======================
+       PERFORMANCE
+  ======================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- =======================
+       TEAM PAGE SCHEMA
+  ======================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "Cartospatial Team",
+    "url": "https://www.cartospatial.example/team.html",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Cartospatial Technologies",
+      "url": "https://www.cartospatial.example/",
+      "logo": "https://www.cartospatial.example/logo.png",
+      "description": "Expert team of land surveyors, drone operators, LiDAR technicians, GIS analysts and data specialists providing geospatial services across India.",
+      "employee": [
+        {
+          "@type": "Person",
+          "jobTitle": "Land Surveyor"
+        },
+        {
+          "@type": "Person",
+          "jobTitle": "Drone Pilot"
+        },
+        {
+          "@type": "Person",
+          "jobTitle": "LiDAR Specialist"
+        },
+        {
+          "@type": "Person",
+          "jobTitle": "GIS Analyst"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No: 114, Kamalar Street, Darasuram",
+        "addressLocality": "Kumbakonam",
+        "postalCode": "612702",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://www.facebook.com/cartospatial",
+        "https://www.linkedin.com/company/cartospatial"
+      ]
+    }
+  }
+  </script>
+
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <style>
+    /* Team Page Specific Styles */
+    .team-hero {
+      background: linear-gradient(135deg, var(--dark) 0%, #0d2d52 100%);
+      padding: 80px 20px 60px;
+      text-align: center;
+      color: white;
+    }
+    
+    .team-hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+      color: var(--brand);
+    }
+    
+    .team-hero p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+    
+    .team-section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .team-intro {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    
+    .team-intro h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 15px;
+    }
+    
+    .team-intro p {
+      font-size: 1.1rem;
+      color: #666;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+    
+    .team-group-photo {
+      max-width: 1000px;
+      margin: 50px auto;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    }
+    
+    .team-group-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .team-description {
+      max-width: 900px;
+      margin: 60px auto 0;
+      text-align: center;
+    }
+    
+    .team-description h3 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 25px;
+    }
+    
+    .team-description p {
+      font-size: 1.05rem;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    
+    .team-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      margin-top: 50px;
+      padding: 40px 0;
+      border-top: 2px solid #f0f0f0;
+    }
+    
+    .stat-item {
+      text-align: center;
+    }
+    
+    .stat-item h4 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--brand);
+      margin-bottom: 10px;
+    }
+    
+    .stat-item p {
+      font-size: 1rem;
+      color: #666;
+      font-weight: 600;
+      text-align: center;
+    }
+    
+    @media (max-width: 768px) {
+      .nav-left img{width:70px;height:auto}
+      
+      .team-hero h1 {
+        font-size: 2rem;
+      }
+      
+      .team-hero p {
+        font-size: 1rem;
+      }
+      
+      .team-intro h2 {
+        font-size: 2rem;
+      }
+      
+      .team-description h3 {
+        font-size: 1.5rem;
+      }
+      
+      .team-description p {
+        font-size: 1rem;
+      }
+      
+      .team-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 30px 0;
+      }
+      
+      .stat-item h4 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<!-- =========================
+     TOP HEADER
+========================= -->
+<header class="top-header">
+  <div class="logo">
+    <img src="/assests/logo1.png" alt="logo">
+  </div>
+
+  <button class="quote-btn js-open-request-form">Request a Quote</button>
+
+  <div class="contact-info">
+    <div class="contact-item">
+      <i class="fa-solid fa-phone"></i>
+      <div>
+        <strong>Call Now</strong><br>
+        <small>+91 8015620828</small>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-regular fa-envelope"></i>
+      <div>
+        <strong>Email</strong><br>
+        <small>cartospatialtechnologies@gmail.com</small>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <div>
+        <strong>Address</strong><br>
+        <small>No: 114 Darasuram, Kumbakonam</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<nav class="nav">
+  <div class="nav-container">
+    <div class="nav-left">
+      <img src="/assests/logo1.png" alt="Cartospatial Logo">
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="/Home.html">HOME</a></li>
+
+      <li class="dropdown">
+        <span>PAGES</span>
+        <ul class="submenu">
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <!-- <li><a href="#">FAQ</a></li> -->
+        </ul>
+      </li>
+
+      <li class="dropdown">
+        <span>OUR SERVICES</span>
+        <ul class="submenu">
+          <li><a href="/pages/services/Totalstation.html">Total Station</a></li>
+          <li><a href="/pages/services/DGPS.html">DGPS</a></li>
+          <li><a href="/pages/services/Drone.html">Drone</a></li>
+          <li><a href="/pages/services/Photogrammetry.html">Photogrammetry</a></li>
+          <li><a href="/pages/services/Lidar.html">LiDAR</a></li>
+          <li><a href="/pages/services/Bathymetric.html">Bathymetric</a></li>
+          <li><a href="/pages/services/GIS.html">GIS</a></li>
+          <li><a href="/pages/services/Dataprocessing.html">Data Processing</a></li>
+        </ul>
+      </li>
+
+      <li><a href="/pages/project/project.html">PROJECTS</a></li>
+      <!-- <li><a href="#">BLOG</a></li> -->
+      <li><a href="/pages/contact/contact.html">CONTACT US</a></li>
+    </ul>
+
+    <div class="nav-icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-brands fa-facebook-f"></i>
+    </div>
+
+    <button class="hamburger" aria-label="Open navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</nav>
+
+<div class="panel-overlay"></div>
+
+<!-- =========================
+     MOBILE SLIDE PANEL
+========================= -->
+<aside class="mobile-panel">
+  <button class="close-panel" aria-label="Close navigation">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+
+  <ul class="mobile-menu">
+    <li><a href="/Home.html">HOME</a></li>
+
+    <li class="m-dropdown">
+      <button class="m-trigger" type="button">
+        PAGES <span class="toggle">+</span>
+      </button>
+      <ul class="m-submenu">
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/team.html">Team</a></li>
+        <!-- <li><a href="#">FAQ</a></li> -->
+      </ul>
+    </li>
+
+    <li class="m-dropdown">
+      <button class="m-trigger" type="button">
+        OUR SERVICES <span class="toggle">+</span>
+      </button>
+      <ul class="m-submenu">
+        <li><a href="/pages/services/Totalstation.html">Total Station</a></li>
+        <li><a href="/pages/services/DGPS.html">DGPS</a></li>
+        <li><a href="/pages/services/Drone.html">Drone</a></li>
+        <li><a href="/pages/services/Photogrammetry.html">Photogrammetry</a></li>
+        <li><a href="/pages/services/Lidar.html">LiDAR</a></li>
+        <li><a href="/pages/services/Bathymetric.html">Bathymetric</a></li>
+        <li><a href="/pages/services/GIS.html">GIS</a></li>
+        <li><a href="/pages/services/Dataprocessing.html">Data Processing</a></li>
+      </ul>
+    </li>
+
+    <li><a href="/pages/project/project.html">PROJECTS</a></li>
+    <!-- <li><a href="#">BLOG</a></li> -->
+    <li><a href="/pages/contact/contact.html">CONTACT US</a></li>
+  </ul>
+</aside>
+
+<!-- =========================
+     TEAM HERO SECTION
+========================= -->
+<section class="team-hero">
+  <h1>Meet Our Expert Team</h1>
+  <p>
+    Dedicated professionals with years of experience in land surveying, geospatial technology, 
+    and data analysis. Together, we deliver precision and excellence in every project.
+  </p>
+</section>
+
+<!-- =========================
+     TEAM SECTION
+========================= -->
+<section class="team-section">
+  <div class="team-intro">
+    <h2>Our Professionals</h2>
+    <p>
+      Our team combines technical expertise with practical field experience to deliver 
+      comprehensive surveying and geospatial solutions. From advanced drone operations 
+      to precise LiDAR scanning, each member brings specialized skills to ensure your 
+      project's success.
+    </p>
+  </div>
+
+  <div class="team-group-photo">
+    <img src="/assests/team.jpg" alt="Cartospatial Team Photo">
+  </div>
+
+  <div class="team-description">
+    <h3>Meet Our Experts</h3>
+    <p>
+      At Cartospatial Technologies, we pride ourselves on having a dedicated team of professionals 
+      who are passionate about delivering accurate and reliable surveying solutions. Our team includes 
+      experienced surveyors, licensed drone pilots, GIS analysts, LiDAR specialists, and data processing 
+      experts who work collaboratively to ensure every project meets the highest standards of precision 
+      and quality.
+    </p>
+    <p>
+      With years of combined experience in the field, our professionals utilize cutting-edge technology 
+      and proven methodologies to handle projects of all scales — from small-scale land surveys to 
+      large infrastructure mapping. We are committed to understanding your unique requirements and 
+      delivering tailored solutions that exceed expectations.
+    </p>
+    <div class="team-stats">
+      <div class="stat-item">
+        <h4>15+</h4>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-item">
+        <h4>500+</h4>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-item">
+        <h4>10+</h4>
+        <p>Expert Team Members</p>
+      </div>
+      <div class="stat-item">
+        <h4>100%</h4>
+        <p>Client Satisfaction</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     FOOTER
+========================= -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <div class="footer-logo">
+        <i class="fa-solid fa-helmet-safety"></i>
+        <h2>Cartospatial</h2>
+      </div>
+      <p>
+        We provide professional land surveying and geospatial solutions using
+        modern technologies such as Drone, LiDAR, and DGPS for precision mapping
+        and infrastructure excellence.
+      </p>
+      <h3 class="footer-phone">+91 8015620828</h3>
+      <a href="/pages/contact/contact.html" class="footer-btn">REQUEST WITH ONLINE FORM</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="/Home.html">Home</a></li>
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/pages/services/Totalstation.html">Services</a></li>
+        <li><a href="/pages/project/project.html">Projects</a></li>
+        <li><a href="/pages/contact/contact.html">Contact</a></li>
+        <li><a href="/team.html">Team</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i>No: 114, Kamalar street, Darasuram, Kumbakonam - 612702</li>
+        <li><i class="fa-solid fa-envelope"></i> cartospatialtechnologies@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> +91 8015620828</li>
+        <li><i class="fa-solid fa-headset"></i> +91 9843500114</li>
+      </ul>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Developed and Designed by <span>Muthu Yuvaraj</span></p>
+  </div>
+</footer>
+
+<!-- =========================
+     NAVIGATION SCRIPTS
+========================= -->
+<script>
+/* MOBILE NAV */
+const hamburger = document.querySelector(".hamburger");
+const panel = document.querySelector(".mobile-panel");
+const navOverlay = document.querySelector(".panel-overlay");
+const closeBtn = document.querySelector(".close-panel");
+
+if (hamburger && panel && navOverlay && closeBtn) {
+  const closePanel = () => {
+    panel.classList.remove("open");
+    navOverlay.classList.remove("show");
+    document.body.style.overflow = "auto";
+  };
+
+  hamburger.addEventListener("click", () => {
+    panel.classList.add("open");
+    navOverlay.classList.add("show");
+    document.body.style.overflow = "hidden";
+  });
+
+  closeBtn.addEventListener("click", closePanel);
+  navOverlay.addEventListener("click", closePanel);
+}
+
+/* MOBILE DROPDOWNS */
+document.querySelectorAll(".m-dropdown").forEach(drop => {
+  const trigger = drop.querySelector(".m-trigger");
+  const toggle = drop.querySelector(".toggle");
+  if (!trigger || !toggle) return;
+
+  trigger.addEventListener("click", e => {
+    e.preventDefault();
+    drop.classList.toggle("open");
+    toggle.textContent = drop.classList.contains("open") ? "−" : "+";
+  });
+});
+</script>
+
+<script src="/script.js"></script>
+</body>
+</html>

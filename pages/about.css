@@ -1,0 +1,1155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+* {
+  box-sizing: border-box;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+body {
+  color: #fff;
+}
+
+.contact-info i {
+  background-color: #f7931e; /* orange */
+  color: #fff;               /* icon color white */
+  padding: 10px;             /* space around icon */
+  border-radius: 50%;        /* make it circular */
+  font-size: 16px;           /* icon size */
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;         /* space between icon and text */
+}
+
+
+/* general reset kept elsewhere */
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background: #fff;
+  color: #222;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* logo */
+.top-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.top-header .logo h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* contact area: items laid out in a row, keep spacing */
+.top-header .contact-info {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* each contact item groups icon + text */
+.top-header .contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* the circular icon background — keep your sizes exactly */
+.top-header .contact-item i {
+  background-color: #f7931e; /* orange */
+  color: #fff;               /* icon color white */
+  padding: 10px;             /* space around icon */
+  border-radius: 50%;        /* make it circular */
+  font-size: 16px;           /* icon size */
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* contact text */
+.top-header .contact-text {
+  font-size: 14px;
+  color: #222;
+  line-height: 1.1;
+}
+
+/* Request button (kept same) */
+.top-header .quote-btn {
+  background-color: #f7931e;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 3px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.contact-info i {
+  background-color: #f7931e; /* orange */
+  color: #fff;               /* icon color white */
+  padding: 10px;             /* space around icon */
+  border-radius: 50%;        /* make it circular */
+  font-size: 16px;           /* icon size */
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;         /* space between icon and text */
+}
+
+
+/* Top Header */
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background: #fff;
+  color: #222;
+  flex-wrap: wrap;
+}
+
+.top-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-header .logo h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.top-header .quote-btn {
+  background-color: #f7931e;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 3px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.top-header .contact-info {
+  display: flex;
+  gap: 30px;
+}
+
+.top-header .contact-info div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-header .contact-info i {
+  font-size: 20px;
+  color: #f7931e;
+}
+
+* general reset kept elsewhere */
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background: #fff;
+  color: #222;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* logo */
+.top-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.top-header .logo h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* contact area: items laid out in a row, keep spacing */
+.top-header .contact-info {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* each contact item groups icon + text */
+.top-header .contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* the circular icon background — keep your sizes exactly */
+.top-header .contact-item i {
+  background-color: #f7931e; /* orange */
+  color: #fff;               /* icon color white */
+  padding: 10px;             /* space around icon */
+  border-radius: 50%;        /* make it circular */
+  font-size: 16px;           /* icon size */
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* contact text */
+.top-header .contact-text {
+  font-size: 14px;
+  color: #222;
+  line-height: 1.1;
+}
+
+/* Request button (kept same) */
+.top-header .quote-btn {
+  background-color: #f7931e;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 3px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/*  */
+
+/* Mobile (≤ 480px): show only the logo, hide contact info + button */
+/* 📱 Mobile (≤ 480px): show only logo */
+@media (max-width: 480px) {
+
+  /* hide everything except logo */
+  .top-header .contact-info,
+  .top-header .quote-btn {
+    display: none;
+  }
+
+  /* keep header compact */
+  .top-header {
+    justify-content: flex-start;
+    padding: 10px 20px;
+    display: none;
+  }
+}
+
+/* 📱➡️📲 Tablet & above (≥ 481px) */
+@media (min-width: 481px) {
+  .top-header {
+    display: flex;
+  }
+
+  .top-header .contact-info,
+  .top-header .quote-btn {
+    display: flex;
+  }
+}
+
+
+
+
+/* Navbar */
+/* ============ BASE NAVBAR ============ */
+.nav {
+  background: #071c34;
+  color: #fff;
+  width: 100%;
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  display: none;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-icons i {
+  font-size: 18px;
+  margin-left: 22px;
+  cursor: pointer;
+}
+/* 📱 MOBILE (≤ 480px) */
+/* Default (Desktop / Laptop) — hide mobile logo */
+.nav-left {
+  display: none;
+}
+
+/* Show mobile logo ONLY on mobile (≤ 768px) */
+@media (max-width: 768px) {
+  .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Show CST only on mobile */
+  .nav-left .brand {
+    display: block;
+  }
+}
+
+/* Desktop & Laptop hide CST always */
+@media (min-width: 769px) {
+  .nav-left .brand {
+    display: none !important;
+  }
+}
+
+
+/* Hover underline */
+.nav-links li:hover a {
+  color: #f7931e;
+}
+
+/* ============ DESKTOP DROPDOWNS ============ */
+.dropdown {
+  position: relative;
+}
+
+.submenu {
+  position: absolute;
+  background: #fff;
+  list-style: none;
+  top: 40px;
+  width: 180px;
+  padding: 10px 0;
+  border-radius: 6px;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.submenu li a {
+  color: #071c34 !important;
+  padding: 10px 15px;
+  display: block;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+/* ============ MOBILE PANEL ============ */
+.hamburger {
+  font-size: 26px;
+  display: none;
+  cursor: pointer;
+}
+
+.mobile-panel {
+  position: fixed;
+  top: 0;
+  right: -320px;
+  width: 300px;
+  height: 100%;
+  background: white;
+  color: black;
+  padding: 60px 20px;
+  transition: 0.35s ease-in-out;
+  z-index: 2000;
+  box-shadow: -4px 0 15px rgba(0,0,0,0.2);
+}
+
+.mobile-panel.open {
+  right: 0;
+}
+
+.close-panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.mobile-menu {
+  list-style: none;
+}
+
+.mobile-menu li {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #071c34;
+  font-weight: 600;
+}
+
+/* --- Mobile dropdowns --- */
+.m-dropdown .m-submenu {
+  display: none;
+  padding-left: 15px;
+}
+
+.m-dropdown.open .m-submenu {
+  display: block;
+}
+
+.toggle {
+  float: right;
+  font-weight: bold;
+  color: #f7931e;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 900px) {
+  .desktop-menu {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+}
+
+
+.page-banner {
+  background: url("/assests/abbg.jpg") center/cover no-repeat;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.page-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 17, 37, 0.85); /* dark overlay */
+}
+
+.banner-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.banner-content h1 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.banner-content p {
+  font-size: 18px;
+}
+
+.banner-content a {
+  color: #ffffff;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.banner-content span {
+  color: #ff7b00; /* orange highlight */
+  font-weight: 600;
+}
+
+.about-section {
+  width: 100%;
+  max-width: 1300px;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  gap: 40px;
+}
+
+.about-left {
+  flex: 1;
+}
+
+.about-right {
+  flex: 1;
+}
+
+.about-right img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.about-sub {
+  color: #d59126;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.about-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #0c1a36;
+  margin-bottom: 40px;
+  line-height: 1.3;
+}
+
+.about-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.experience-box {
+  background: #ec7f1b;
+  color: #fff;
+  writing-mode: vertical-rl;
+  padding: 25px 10px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.bold {
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #0c1a36;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* TOP WORK PROCESS */
+.work-process{
+    text-align:center;
+    padding:80px 0;
+    background:#f7f7f7;
+}
+.wp-sub{color:#d59126;font-size:14px;font-weight:600;margin-bottom:10px;letter-spacing:1px;}
+.wp-title{font-size:42px;color:#0c1a36;font-weight:900;margin-bottom:60px;}
+
+.wp-steps{display:flex;justify-content:center;gap:80px;max-width:1200px;margin:auto;}
+.wp-card{position:relative;width:290px;}
+.wp-bg-num{font-size:110px;font-weight:900;color:#eaeaea;position:absolute;top:-20px;left:-15px;z-index:0;}
+.wp-card-head{display:flex;align-items:center;gap:12px;position:relative;z-index:2;}
+.wp-num-box{background:#ec7f1b;padding:5px 12px;font-size:13px;font-weight:700;color:#fff;}
+.wp-card h3{font-size:20px;font-weight:700;color:#0c1a36;margin:0;}
+.wp-card p{margin-top:10px;font-size:15px;color:#6b6b6b;line-height:1.6;position:relative;z-index:2;}
+
+
+/* ORANGE STATS BAR */
+/* Stats bar */
+.stats-bar{
+  background:#ec7f1b;
+  display:flex;
+  justify-content:space-between;   /* tighter */
+  align-items:center;
+  padding:40px 4%;                  /* earlier was 10% → now narrow */
+  gap:20px;
+  flex-wrap:wrap;
+  max-width: 1200px;
+  margin-left: 170px;
+}
+
+/* Each stat */
+.stat-item{
+  text-align:center;
+  color:#fff;
+  min-width:140px;
+}
+
+/* numeric value */
+.stat-item h2{
+  font-size:48px;
+  font-weight:900;
+  margin:10px 0 4px;
+  line-height:1;
+}
+
+/* label */
+.stat-item p{
+  font-size:14px;
+  font-weight:600;
+  margin:0;
+}
+
+/* SVG icon thinner lines */
+.stat-icon{
+  width:50px;          /* earlier 60 — smaller icon */
+  height:50px;
+  display:block;
+  margin:0 auto;
+  stroke:#fff;
+  stroke-width:1.5;    /* thin line look */
+  fill:none;           /* remove fill = line icon look */
+}
+
+/* responsiveness */
+@media (max-width:900px){
+  .stats-bar{padding:30px 3%;}
+  .stat-item h2{font-size:36px;}
+  .stat-icon{width:42px;height:42px;}
+}
+
+/* ========== FOOTER SECTION ========== */
+/* ============================================
+   FOOTER (Clean & Separated)
+   ============================================= */
+
+.footer {
+  background: #071c34;
+  color: #fff;
+  padding: 80px 20px 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+}
+
+/* -------- LEFT SECTION -------- */
+.footer-about .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.footer-about .footer-logo i {
+  background-color: #f7931e;
+  color: #fff;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.footer-about .footer-logo h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.footer-about p {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.footer-phone {
+  font-size: 1.2rem;
+  color: #f7931e;
+  margin-bottom: 15px;
+}
+
+.footer-btn {
+  display: inline-block;
+  background-color: #f7931e;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.footer-btn:hover {
+  background-color: #e9820d;
+}
+
+/* -------- USEFUL LINKS -------- */
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-links ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #f7931e;
+}
+
+/* -------- CONTACT SECTION -------- */
+.footer-contact ul li {
+  font-size: 14px;
+  color: #d1d5db;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.footer-contact ul li i {
+  color: #f7931e;
+  width: 18px;
+  text-align: center;
+}
+
+/* -------- SOCIAL ICONS -------- */
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.footer-social a {
+  background: #f7931e;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+}
+
+.footer-social a:hover {
+  background: #e9830e;
+}
+
+/* -------- BOTTOM BAR -------- */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 50px;
+  padding: 20px 0;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.footer-bottom span {
+  color: #f7931e;
+  font-weight: 600;
+}
+
+/* ============================================
+   RESPONSIVE FOOTER
+   ============================================= */
+
+/* Tablet (≤ 992px) */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile (≤ 600px) */
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+
+
+
+
+/* ============================
+   GLOBAL RESPONSIVE TYPOGRAPHY
+=============================*/
+@media (max-width: 1200px) {
+  body {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 992px) {
+  body {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 12.5px;
+  }
+}
+
+
+/* ============================
+     TOP HEADER RESPONSIVE
+=============================*/
+
+/* Hide on mobile */
+@media (max-width: 600px) {
+  .top-header {
+    display: none;
+  }
+}
+
+
+/* ============================
+          NAVBAR
+=============================*/
+
+/* Desktop */
+@media (min-width: 769px) {
+  .hamburger,
+  .mobile-panel {
+    display: none;
+  }
+
+  .desktop-menu {
+    display: flex;
+  }
+
+  .nav-left .brand {
+    display: none;
+  }
+}
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-left {
+    display: flex !important;
+  }
+
+  .nav-container {
+    padding: 16px 20px;
+  }
+
+  .mobile-panel {
+    width: 75%;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .mobile-panel {
+    width: 90%;
+  }
+}
+
+
+/* ============================
+        PAGE BANNER
+=============================*/
+@media (max-width: 768px) {
+  .page-banner {
+    height: 200px;
+  }
+
+  .banner-content h1 {
+    font-size: 28px;
+  }
+
+  .banner-content p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-banner {
+    height: 160px;
+  }
+
+  .banner-content h1 {
+    font-size: 22px;
+  }
+}
+
+
+/* ============================
+        ABOUT SECTION
+=============================*/
+@media (max-width: 1100px) {
+  .about-title {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 992px) {
+  .about-section {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .about-left,
+  .about-right {
+    flex: 100%;
+  }
+
+  .about-title {
+    font-size: 32px;
+  }
+
+  .about-box {
+    flex-direction: column;
+  }
+
+  .experience-box {
+    writing-mode: horizontal-tb;
+    padding: 10px 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-title {
+    font-size: 26px;
+  }
+
+  .about-section {
+    padding: 10px;
+  }
+}
+
+
+/* ============================
+       WORK PROCESS
+=============================*/
+@media (max-width: 992px) {
+  .wp-steps {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .wp-steps {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .wp-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wp-title {
+    font-size: 26px;
+  }
+}
+
+/* ============================
+         STATS BAR
+=============================*/
+@media (max-width: 1200px) {
+  .stats-bar {
+    margin-left: 0 !important;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-bar {
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .stat-item h2 {
+    font-size: 34px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-item h2 {
+    font-size: 28px;
+  }
+
+  .stat-icon {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+/* ============================
+           FOOTER
+=============================*/
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-about {
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    font-size: 13px;
+  }
+}
+
+.stats-bar {
+  margin-left: 0 !important;
+  padding: 30px 20px;
+  justify-content: center;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .stats-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .nav-container {
+    padding: 16px 20px !important;
+  }
+}
+
+.about-section {
+ max-width: 1300px;
+padding: 30px;
+flex-direction: row;
+
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .about-title {
+    font-size: 28px;
+  }
+  .about-box {
+    flex-direction: column;
+  }
+}
+
+.page-banner {
+  height: auto;
+  min-height: 200px;
+}
+.banner-content h1 {
+  font-size: 26px;
+}
+
+@media (max-width: 768px) {
+  .mobile-panel {
+    width: 100% !important;
+    right: -100% !important;
+  }
+  .mobile-panel.open {
+    right: 0 !important;
+  }
+}
+
+section, div, header, footer {
+  max-width: 100%;
+  overflow-x: hidden;
+}

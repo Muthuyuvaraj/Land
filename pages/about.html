@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <!-- =========================
+       PRIMARY SEO FOR ABOUT PAGE
+  ========================= -->
+  <title>About Cartospatial Technologies | Land Surveying, Drone Mapping & LiDAR Experts</title>
+
+  <meta name="description" content="Learn about Cartospatial Technologies — a leading land surveying and geospatial company offering Drone Surveys, LiDAR Scanning, DGPS, Photogrammetry, GIS Mapping and Bathymetric Surveys across Tamil Nadu and India." />
+
+  <meta name="keywords" content="about cartospatial, surveying company tamil nadu, geospatial company india, drone mapping experts, lidar survey team, land survey professionals kumbakonam" />
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.cartospatial.example/pages/about.html" />
+
+  <!-- =========================
+       OPEN GRAPH / SOCIAL SHARE
+  ========================= -->
+  <meta property="og:title" content="About Cartospatial | Professional Land Surveying & Geospatial Experts" />
+  <meta property="og:description" content="Leading geospatial mapping company specializing in LiDAR, Drone Mapping, DGPS, GIS and Photogrammetry. Discover our mission, expertise and technical capabilities." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.cartospatial.example/pages/about.html" />
+  <meta property="og:image" content="https://www.cartospatial.example/og-about.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Cartospatial | Land Surveying & Geospatial Services">
+  <meta name="twitter:description" content="Explore who we are — experts in land surveying, drone mapping, LiDAR and GIS solutions for infrastructure and development.">
+  <meta name="twitter:image" content="https://www.cartospatial.example/og-about.jpg">
+
+  <!-- =========================
+       PERFORMANCE: FONTS & ICONS
+  ========================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- =========================
+       STRUCTURED DATA (ABOUT PAGE)
+  ========================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Cartospatial Technologies",
+    "url": "https://www.cartospatial.example/pages/about.html",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Cartospatial Technologies",
+      "url": "https://www.cartospatial.example/",
+      "logo": "https://www.cartospatial.example/logo.png",
+      "image": "https://www.cartospatial.example/about-team.jpg",
+      "description": "Cartospatial Technologies provides Land Surveying, Drone Mapping, LiDAR Scanning, DGPS, GIS Mapping and Photogrammetry services across India.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No: 114, Kamalar Street, Darasuram",
+        "addressLocality": "Kumbakonam",
+        "postalCode": "612702",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 8015620828",
+        "contactType": "Customer Support"
+      },
+      "sameAs": [
+        "https://www.facebook.com/cartospatial",
+        "https://www.linkedin.com/company/cartospatial"
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    /* =========================
+       RESET + LAYOUT SAFETY
+       ========================= */
+    :root { --brand:#f7931e; --dark:#071c34; --nav-pad:18px; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;width:100%;overflow-x:hidden;font-family:"Poppins",sans-serif}
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit;text-decoration:none}
+
+    /* =========================
+       TOP HEADER
+       ========================= */
+    .top-header{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:20px;padding:20px 60px;background:#fff;color:#222;
+    }
+    .top-header .logo{display:flex;gap:10px;align-items:flex-start}
+    .top-header .logo img{width:105px;height:auto;border-radius:2px;object-fit:contain;margin-left:90px}
+    .top-header .logo h2{font-size:1.25rem;font-weight:700;color:#111}
+    .quote-btn{background:var(--brand);color:#fff;padding:11px 24px;border-radius:6px;border:0;font-weight:700;cursor:pointer}
+    .top-header .contact-info{display:flex;gap:15px;align-items:center;margin-right:100px}
+    .top-header .contact-item{display:flex;gap:8px;align-items:center}
+    .top-header .contact-item div{display:flex;flex-direction:column;justify-content:center;line-height:1}
+    .top-header .contact-item strong{font-size:14px;font-weight:600;color:#0c1a36;margin-bottom:-9px}
+    .top-header .contact-item small{font-size:13px;color:#555;font-weight:400;margin-top:-2px}
+    .top-header .contact-item i{
+      background:var(--brand);color:#fff;padding:8px;border-radius:50%;width:36px;height:36px;display:inline-flex;
+      align-items:center;justify-content:center;font-size:16px;flex-shrink:0;
+    }
+
+    /* =========================
+       REQUEST MODAL STYLING
+       ========================= */
+    .request-modal{position:fixed;inset:0;z-index:3000;display:none;align-items:center;justify-content:center;padding:24px 12px;overflow:hidden}
+    .request-modal.open{display:flex}
+    .request-modal__overlay{position:absolute;inset:0;background:rgba(7,28,52,0.7);backdrop-filter:blur(4px)}
+    .request-modal__dialog{position:relative;z-index:1;width:min(640px,100%);max-height:calc(100vh - 64px);overflow-y:auto;background:#fff;border-radius:10px;box-shadow:0 24px 80px rgba(15,23,42,0.45);padding:26px 28px 30px;display:flex;flex-direction:column;gap:16px}
+    .request-modal__close{position:absolute;top:10px;right:12px;border:0;background:transparent;font-size:20px;cursor:pointer;color:#000!important;line-height:1}
+    .request-modal__close:hover{color:#111!important}
+    .request-modal__title{font-size:22px;font-weight:800;color:#071c34;margin:0 26px 4px 0}
+    .request-modal__subtitle{font-size:14px;color:#6b7280;margin:0 0 10px}
+    .request-modal .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .request-modal .form-group{display:flex;flex-direction:column;gap:6px}
+    .request-modal label{font-size:13px;color:#374151;font-weight:600}
+    .request-modal input,.request-modal select,.request-modal textarea{width:100%;padding:11px 12px;border-radius:6px;border:1px solid #e7eaef;background:#f6f7f9;font-size:14px;color:#071c34!important;outline:none;resize:vertical}
+    .request-modal textarea{min-height:120px}
+    .request-modal input::placeholder,.request-modal textarea::placeholder{color:#9aa0a6!important;opacity:1}
+    .request-modal .checkbox-row{display:flex;align-items:flex-start;gap:10px;margin:10px 0 4px;font-size:13px;color:#6b7280}
+    .request-modal .btn-submit{display:inline-block;background:var(--brand);color:#fff!important;padding:12px 22px;border-radius:6px;border:none;font-weight:800;cursor:pointer}
+    .request-modal .btn-submit:disabled{opacity:0.6;cursor:not-allowed}
+    .request-modal__helper{font-size:12px;color:#6b7280;margin-top:6px}
+    .request-modal .req-star{color:#e11d48;font-weight:700;margin-left:4px}
+    @media (max-width:640px){
+      .request-modal{padding:16px 10px}
+      .request-modal__dialog{width:100%;max-height:calc(100vh - 32px);padding:22px 18px 24px}
+      .request-modal .form-grid{grid-template-columns:1fr}
+    }
+
+    /* =========================
+       NAVBAR
+       ========================= */
+    .nav{background:var(--dark);color:#fff;position:relative;z-index:50}
+    .nav-container{max-width:1300px;margin:0 auto;padding:var(--nav-pad) 30px;display:flex;align-items:center;gap:20px;justify-content:space-between}
+    .nav-left{display:none;align-items:center;gap:10px}
+    .nav-left img{width:40px;height:40px;border-radius:6px}
+    .nav-left .brand{font-weight:800;letter-spacing:1px}
+
+    .nav-links{display:flex;gap:30px;list-style:none;align-items:center}
+    .nav-links li{position:relative}
+    .nav-links > li > a, .nav-links > li > span{color:#fff;font-weight:700;letter-spacing:0.6px;padding:6px 0;display:inline-block}
+    .nav-links > li:hover > a{color:var(--brand)}
+    .nav-icons{display:flex;align-items:center;gap:18px}
+    .nav-icons i{font-size:18px;cursor:pointer}
+
+    /* desktop submenu */
+    .submenu{position:absolute;top:calc(100% + 8px);left:0;background:#fff;color:#071c34;min-width:200px;border-radius:8px;box-shadow:0 8px 20px rgba(2,6,23,0.15);display:none;padding:8px 0;z-index:60;list-style:none}
+    .submenu li a{display:block;padding:10px 16px;color:#071c34;font-weight:600}
+    .dropdown:hover .submenu{display:block}
+
+    /* hamburger (mobile toggle) */
+    .hamburger{display:none;font-size:24px;cursor:pointer;color:#fff;background:transparent;border:0}
+
+    /* mobile slide panel */
+    .mobile-panel{
+      position:fixed;top:0;right:-100%;height:100%;width:320px;max-width:92%;
+      background:#fff;color:#071c34;transition:right .32s ease;z-index:2000;padding:64px 20px 20px;box-shadow:-8px 0 30px rgba(2,6,23,0.15);
+      display:flex;flex-direction:column;
+    }
+    .mobile-panel.open{right:0}
+    .mobile-panel .close-panel{position:absolute;top:18px;right:18px;font-size:22px;cursor:pointer;color:#071c34}
+    .mobile-menu{list-style:none;padding:8px 0;display:flex;flex-direction:column;gap:6px}
+    .mobile-menu a{display:block;padding:12px 6px;border-bottom:1px solid #f1f1f1;color:#071c34;font-weight:700}
+    .m-dropdown .m-submenu{display:none;padding-left:12px;list-style:none}
+    .m-dropdown.open .m-submenu{display:block}
+    .m-dropdown .toggle{float:right;color:var(--brand);font-weight:800}
+
+    /* small overlay when panel open */
+    .panel-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.35);z-index:1990;opacity:0;pointer-events:none;transition:opacity .2s}
+    .panel-overlay.show{opacity:1;pointer-events:auto}
+
+    /* =========================
+       PAGE BANNER / HERO
+       ========================= */
+    .page-banner{background:#0b2a4a url('/assests/abbg.jpg') center/cover no-repeat;min-height:260px;display:flex;align-items:center;justify-content:center;position:relative}
+    .page-banner::after{content:"";position:absolute;inset:0;background:rgba(7,28,52,0.6)}
+    .banner-content{position:relative;color:#fff;text-align:center;z-index:1;padding:20px}
+    .banner-content h1{font-size:36px;letter-spacing:1px}
+    .banner-content span { color: #ff7b00; /* orange highlight */ font-weight: 600; }
+
+    /* =========================
+       MAIN LAYOUT — ABOUT / FEATURES / STATS
+       ========================= */
+    .container{max-width:1200px;margin:0 auto;padding:36px 20px}
+    .about-section{display:flex;gap:40px;align-items:center}
+    .about-left{flex:1}
+    .about-right{flex:1}
+    .about-title{font-size:40px;color:#0c1a36;margin-bottom:18px}
+    .about-sub{color:var(--brand);font-weight:700;margin-bottom:12px}
+    .about-text p{color:#444;line-height:1.6}
+    .eyebrow{font-size:.9rem;color:#6b7280;margin-bottom:12px}
+.highlight{font-weight:600;color:#374151;margin-bottom:14px;text-align:justify;font-weight:bold;}
+.description{color:#555;line-height:1.7;text-align:justify;margin-bottom:18px}
+
+    .stats-bar{background:var(--brand);display:flex;gap:20px;align-items:center;justify-content:space-between;padding:28px;border-radius:8px;color:#fff;margin:36px 0}
+    .stat-item{text-align:center;min-width:100px}
+    .stat-item h2{font-size:36px}
+
+
+
+/* ===================================================================
+   FOOTER SECTION — Optimized & Correct (Matches your requirement)
+   =================================================================== */
+
+.footer {
+  background: #071c34;
+  color: #fff;
+  padding: 80px 20px 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+}
+
+/* ---------- ABOUT BLOCK ---------- */
+.footer-about .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.footer-about .footer-logo i {
+  background-color: #f7931e;
+  color: #fff;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50%;
+}
+.footer-about .footer-logo h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.footer-about p {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+.footer-phone {
+  font-size: 1.2rem;
+  color: #f7931e;
+  margin-bottom: 15px;
+}
+.footer-btn {
+  display: inline-block;
+  background-color: #f7931e;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+.footer-btn:hover {
+  background-color: #e9820d;
+}
+
+/* ---------- USEFUL LINKS ---------- */
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.footer-links ul,
+.footer-contact ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+.footer-links ul li a {
+  color: #d1d5db;
+  font-size: 14px;
+  text-decoration: none;
+}
+.footer-links ul li a:hover {
+  color: #f7931e;
+}
+
+/* ---------- CONTACT ---------- */
+.footer-contact ul li {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #d1d5db;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.footer-contact ul li i {
+  color: #f7931e;
+  width: 18px;
+  text-align: center;
+}
+
+/* ---------- SOCIAL ICONS ---------- */
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.footer-social a {
+  background: #f7931e;
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+.footer-social a:hover {
+  background: #e9830e;
+}
+
+/* ---------- BOTTOM BAR ---------- */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 50px;
+  padding: 20px 0;
+  color: #d1d5db;
+  font-size: 14px;
+}
+.footer-bottom span {
+  color: #f7931e;
+  font-weight: 600;
+}
+
+/* ===================================================================
+   RESPONSIVE — EXACTLY LIKE YOUR 2nd & 3rd IMAGES
+   =================================================================== */
+
+/* Tablet (2 columns) */
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile (1 column + correct order) */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .footer-about {
+    order: 1;
+  }
+
+  .footer-links {
+    order: 2;
+  }
+
+  .footer-contact {
+    order: 3;
+  }
+
+  .footer-bottom {
+    margin-top: 35px;
+  }
+}
+
+ 
+
+
+
+    /* =========================
+       RESPONSIVE RULES
+       ========================= */
+    @media (max-width:1200px){
+      .nav-container{padding:14px 24px}
+      .about-title{font-size:34px}
+    }
+
+    @media (max-width:992px){
+      .about-section{flex-direction:column}
+      .stats-bar{flex-direction:column;align-items:center;text-align:center}
+    }
+
+    /* mobile / tablet */
+    @media (max-width:768px){
+      /* hide top header for small screens to save space (you can change) */
+      .top-header{display:none}
+
+      /* show mobile-left logo */
+      .nav-left{display:flex;align-items:center;gap:8px}
+      .nav-left img{width:70px;height:auto}
+      .nav-left .brand{font-weight:800;color:#fff}
+
+      /* hide desktop menu/icons */
+      .nav-links, .nav-icons{display:none}
+      .hamburger{display:inline-block}
+
+      /* nav container padding smaller */
+      .nav-container{padding:12px 18px}
+
+      /* mobile panel width adjustments */
+      .mobile-panel{width:80%;max-width:360px}
+    }
+
+    @media (max-width:480px){
+      .banner-content h1{font-size:22px}
+      .about-title{font-size:26px}
+      .mobile-panel{width:92%}
+    }
+
+    /* small accessibility/touch improvements */
+    .mobile-menu a{padding:14px 8px;font-size:16px}
+
+   
+
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Top header (hidden on small screens) -->
+  <header class="top-header" role="banner">
+    <div class="logo">
+      <img src="/assests/logo1.png" alt="Cartospatial logo">
+    </div>
+
+    <button class="quote-btn js-open-request-form">Request a Quote</button>
+
+    <div class="contact-info" aria-hidden="false">
+      <div class="contact-item">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+        <div>
+          <strong>Call Now</strong><br>
+          <small>+91 8015620828</small>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        <div>
+          <strong>Email</strong><br>
+          <small>cartospatialtechnologies@gmail.com</small>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        <div>
+          <strong>Address</strong><br>
+          <small>No: 114 Darasuram, Kumbakonam</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-container">
+      <!-- mobile-only logo / brand -->
+      <div class="nav-left" aria-hidden="false">
+        <img src="/assests/logo1.png" alt="logo small">
+      </div>
+
+      <!-- DESKTOP LINKS -->
+      <ul class="nav-links" role="menubar" aria-hidden="false">
+        <li role="none"><a role="menuitem" href="/Home.html">HOME</a></li>
+
+        <li class="dropdown" role="none">
+          <span role="menuitem" aria-haspopup="true">PAGES</span>
+          <ul class="submenu" role="menu" aria-label="Pages submenu">
+            <li role="none"><a role="menuitem" href="#about">About</a></li>
+            <li role="none"><a role="menuitem" href="/team.html">Team</a></li>
+            <!-- <li role="none"><a role="menuitem" href="#">FAQ</a></li> -->
+          </ul>
+        </li>
+
+        <li class="dropdown" role="none">
+          <span role="menuitem" aria-haspopup="true">OUR SERVICES</span>
+          <ul class="submenu" role="menu" aria-label="Services submenu">
+        <li><a href="/pages/services/Totalstation.html">Total Station</a></li>
+          <li><a href="/pages/services/DGPS.html">DGPS</a></li>
+          <li><a href="/pages/services/Drone.html">Drone</a></li>
+          <li><a href="/pages/services/Photogrammetry.html">Photogrammetry</a></li>
+          <li><a href="/pages/services/Lidar.html">LiDAR</a></li>
+          <li><a href="/pages/services/Bathymetric.html">Bathymetric</a></li>
+          <li><a href="/pages/services/GIS.html">GIS</a></li>
+          <li><a href="/pages/services/Dataprocessing.html">Data Processing</a></li>
+          </ul>
+        </li>
+
+        <li role="none"><a role="menuitem" href="/pages/project/project.html">PROJECTS</a></li>
+        <!-- <li role="none"><a role="menuitem" href="#blog">BLOG</a></li> -->
+        <li role="none"><a role="menuitem" href="/pages/contact/contact.html">CONTACT US</a></li>
+      </ul>
+
+      <!-- icons (desktop) -->
+      <div class="nav-icons" aria-hidden="false">
+       <a href="#"><i class="fa-solid fa-magnifying-glass" title="Search"></i></a> </i>
+        <a href=""><i class="fa-brands fa-facebook-f" title="Facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter" title="Twitter"></i></a>
+      </div>
+
+      <!-- hamburger (mobile) -->
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- overlay (for mobile panel) -->
+  <div class="panel-overlay" aria-hidden="true"></div>
+
+  <!-- mobile slide panel -->
+  <aside class="mobile-panel" aria-hidden="true" aria-label="Mobile menu">
+    <button class="close-panel" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+
+    <ul class="mobile-menu">
+      <li><a href="/Home.html">HOME</a></li>
+
+      <li class="m-dropdown">
+        <button class="m-trigger" style="background:none;border:0;padding:12px 6px;width:100%;text-align:left;font-weight:700;cursor:pointer">
+          PAGES <span class="toggle">+</span>
+        </button>
+        <ul class="m-submenu">
+          <li><a href="#about">About</a></li>
+          <li><a href="/team.html">Team</a></li>
+          <!-- <!-- <li><a href="#">FAQ</a></li> --> -->
+        </ul>
+      </li>
+
+      <li class="m-dropdown">
+        <button class="m-trigger" style="background:none;border:0;padding:12px 6px;width:100%;text-align:left;font-weight:700;cursor:pointer">
+          OUR SERVICES <span class="toggle">+</span>
+        </button>
+        <ul class="m-submenu">
+          <li><a href="/pages/services/Totalstation.html">Total Station</a></li>
+          <li><a href="/pages/services/DGPS.html">DGPS</a></li>
+          <li><a href="/pages/services/Drone.html">Drone</a></li>
+          <li><a href="/pages/services/Photogrammetry.html">Photogrammetry</a></li>
+          <li><a href="/pages/services/Lidar.html">LiDAR</a></li>
+          <li><a href="/pages/services/Bathymetric.html">Bathymetric</a></li>
+          <li><a href="/pages/services/GIS.html">GIS</a></li>
+          <li><a href="/pages/services/Dataprocessing.html">Data Processing</a></li>
+        </ul>
+      </li>
+
+      <li><a href="/pages/project/project.html">PROJECTS</a></li>
+      <!-- <!-- <li><a href="#">BLOG</a></li> --> -->
+      <li><a href="/pages/contact/contact.html">CONTACT US</a></li>
+    </ul>
+  </aside>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner"> <div class="banner-content"> <h1>About Us</h1> <p> <a href="#">Home</a> &nbsp; > &nbsp; <span>About Us</span> </p> </div> </section>
+
+  <!-- MAIN CONTENT (example) -->
+  <main>
+    <div class="container">
+      <section class="about-section" id="about">
+        <div class="about-left">
+          <p class="about-sub">ABOUT US</p>
+          <h2 class="about-title"> Ready to deliver smarter, sharper, and more precise mapping solutions than ever before</h2>
+          <div class="about-text">
+               <p class="eyebrow">Precision mapping • LiDAR • Drone photogrammetry • DGPS • GIS</p>
+            <p class="highlight">
+          At <strong>Cartospatial Technologies</strong> we transform raw geography into actionable intelligence.
+          Using topographic surveying, LiDAR, drone photogrammetry and DGPS workflows, we deliver accurate,
+          timely and future-ready geospatial products that empower infrastructure, environment and development projects.
+        </p>
+
+        <p class="description">
+          Whether for infrastructure, land development, environment, or smart city initiatives, our mission is to
+          make every project stronger and smarter — grounded in rigorous data quality, clear reporting and efficient delivery.
+        </p>
+          </div>
+        </div>
+        <div class="about-right">
+          <img src="/assests/aboutus.jpg" alt="Team in field">
+        </div>
+      </section>
+
+      <section class="stats-bar" aria-label="Statistics">
+        <div class="stat-item"><h2>100</h2><p>Happy Clients</p></div>
+        <div class="stat-item"><h2>100</h2><p>Projects</p></div>
+        <div class="stat-item"><h2>20</h2><p>Work Employed</p></div>
+        <div class="stat-item"><h2>100</h2><p>Planning Services</p></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- =========================
+       REQUEST ONLINE FORM MODAL
+       ========================= -->
+  <div class="request-modal" id="request-modal" aria-hidden="true">
+    <div class="request-modal__overlay"></div>
+    <div class="request-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle">
+      <button class="request-modal__close" aria-label="Close form">&times;</button>
+      <h2 id="requestModalTitle" class="request-modal__title">Request a Project Quote</h2>
+      <p class="request-modal__subtitle">Share your land surveying or mapping requirements. We'll get back via phone / WhatsApp with a tailored quote.</p>
+      <form id="request-online-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="ro-name">Full Name <span class="req-star">*</span></label>
+            <input id="ro-name" name="name" type="text" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="ro-company">Company / Organization (optional)</label>
+            <input id="ro-company" name="company" type="text" placeholder="Company name">
+          </div>
+          <div class="form-group">
+            <label for="ro-email">Email <span class="req-star">*</span></label>
+            <input id="ro-email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="ro-phone">Phone / WhatsApp <span class="req-star">*</span></label>
+            <input id="ro-phone" name="phone" type="text" placeholder="+91 XXXXX XXXXX" required>
+          </div>
+          <div class="form-group">
+            <label for="ro-service">Required Service <span class="req-star">*</span></label>
+            <select id="ro-service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Total Station Survey</option>
+              <option>DGPS Survey</option>
+              <option>Drone Mapping</option>
+              <option>LiDAR Survey</option>
+              <option>Bathymetric Survey</option>
+              <option>Photogrammetry</option>
+              <option>GIS / Data Processing</option>
+              <option>Others</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ro-location">Site Location <span class="req-star">*</span></label>
+            <input id="ro-location" name="location" type="text" placeholder="City / Site location" required>
+          </div>
+        </div>
+        <div class="form-group" style="margin-top:10px;">
+          <label for="ro-message">Project Details <span class="req-star">*</span></label>
+          <textarea id="ro-message" name="message" placeholder="Project type, area (in acres/sq.ft), timeline and any specific requirements" required></textarea>
+        </div>
+        <div class="form-grid" style="margin-top:8px;">
+          <div class="form-group">
+            <label for="ro-budget">Estimated Budget (optional)</label>
+            <input id="ro-budget" name="budget" type="text" placeholder="e.g. ₹50,000 - ₹2,00,000">
+          </div>
+          <div class="form-group">
+            <label for="ro-contact-pref">Preferred Contact <span class="req-star">*</span></label>
+            <select id="ro-contact-pref" name="contactPreference" required>
+              <option value="">Select</option>
+              <option value="phone">Phone Call</option>
+              <option value="whatsapp">WhatsApp</option>
+              <option value="email">Email</option>
+            </select>
+          </div>
+        </div>
+        <div class="checkbox-row">
+          <input id="ro-accept" type="checkbox" required>
+          <label for="ro-accept">I agree to be contacted by Cartospatial Technologies via phone / WhatsApp / email.</label>
+        </div>
+        <button type="submit" class="btn-submit" id="ro-submit-btn">Submit Request</button>
+        <p class="request-modal__helper">After submitting, we can also open WhatsApp with your enquiry pre-filled so you get an instant chat record.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <div class="footer-logo">
+        <i class="fa-solid fa-helmet-safety"></i>
+        <h2>Cartospatial</h2>
+      </div>
+      <p>
+        We provide professional land surveying and geospatial solutions using
+        modern technologies such as Drone, LiDAR, and DGPS for precision mapping
+        and infrastructure excellence.
+      </p>
+      <h3 class="footer-phone">+91 8015620828</h3>
+      <!-- also opens modal -->
+      <a href="/pages/contact/contact.html" class="footer-btn js-open-request-form">REQUEST WITH ONLINE FORM</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="/Home.html">Home</a></li>
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/pages/services/Totalstation.html">Services</a></li>
+        <li><a href="/pages/project/project.html">Projects</a></li>
+        <li><a href="/pages/contact/contact.html">Contact</a></li>
+        <!-- <li><a href="#">Locations</a></li> -->
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i>No: 114, Kamalar street, Darasuram, Kumbakonam - 612702</li>
+        <li><i class="fa-solid fa-envelope"></i> cartospatialtechnologies@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> +91 8015620828</li>
+        <li><i class="fa-solid fa-headset"></i> +91 9843500114</li>
+      </ul>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Developed and Designed by <span>Muthu Yuvaraj</span></p>
+  </div>
+</footer>
+
+
+  <!-- =========================
+     SCRIPTS (menu behavior)
+     ========================= -->
+  <script>
+    (function () {
+      const hamburger = document.querySelector('.hamburger');
+      const mobilePanel = document.querySelector('.mobile-panel');
+      const closePanel = document.querySelector('.close-panel');
+      const overlay = document.querySelector('.panel-overlay');
+      const navLeft = document.querySelector('.nav-left');
+      const navToggleBtn = hamburger;
+
+      // open mobile panel
+      function openPanel() {
+        mobilePanel.classList.add('open');
+        overlay.classList.add('show');
+        document.body.style.overflow = 'hidden';
+        hamburger.setAttribute('aria-expanded', 'true');
+        mobilePanel.setAttribute('aria-hidden', 'false');
+        overlay.setAttribute('aria-hidden', 'false');
+      }
+      // close
+      function closePanelFn() {
+        mobilePanel.classList.remove('open');
+        overlay.classList.remove('show');
+        document.body.style.overflow = '';
+        hamburger.setAttribute('aria-expanded', 'false');
+        mobilePanel.setAttribute('aria-hidden', 'true');
+        overlay.setAttribute('aria-hidden', 'true');
+      }
+
+      // click handlers
+      hamburger && hamburger.addEventListener('click', openPanel);
+      closePanel && closePanel.addEventListener('click', closePanelFn);
+      overlay && overlay.addEventListener('click', closePanelFn);
+
+      // Esc to close
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closePanelFn();
+      });
+
+      // mobile dropdown accordions
+      document.querySelectorAll('.m-dropdown').forEach(function (drop) {
+        const trigger = drop.querySelector('.m-trigger');
+        const toggle = drop.querySelector('.toggle');
+
+        trigger && trigger.addEventListener('click', function (e) {
+          e.preventDefault();
+          drop.classList.toggle('open');
+          if (drop.classList.contains('open')) toggle.textContent = '−';
+          else toggle.textContent = '+';
+        });
+      });
+
+      // Optional: prevent right-side scroll space (small fix if content is slightly wider)
+      function snapLayoutFix() {
+        // ensure body doesn't have accidental margin/padding causing horizontal scroll
+        document.documentElement.style.overflowX = 'hidden';
+        document.body.style.overflowX = 'hidden';
+      }
+      snapLayoutFix();
+      window.addEventListener('resize', snapLayoutFix);
+
+      /* REQUEST ONLINE FORM MODAL */
+      const requestModal = document.getElementById("request-modal");
+      if (requestModal) {
+        const requestOverlay = requestModal.querySelector(".request-modal__overlay");
+        const requestCloseBtn = requestModal.querySelector(".request-modal__close");
+
+        const openRequestModal = () => {
+          requestModal.classList.add("open");
+          requestModal.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden";
+        };
+
+        const closeRequestModal = () => {
+          requestModal.classList.remove("open");
+          requestModal.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = "";
+        };
+
+        document.querySelectorAll(".js-open-request-form").forEach(btn => {
+          btn.addEventListener("click", e => {
+            e.preventDefault();
+            openRequestModal();
+          });
+        });
+
+        requestOverlay.addEventListener("click", closeRequestModal);
+        requestCloseBtn.addEventListener("click", closeRequestModal);
+
+        window.addEventListener("keydown", e => {
+          if (e.key === "Escape" && requestModal.classList.contains("open")) {
+            closeRequestModal();
+          }
+        });
+
+        const roForm = document.getElementById("request-online-form");
+        const roSubmitBtn = document.getElementById("ro-submit-btn");
+
+        if (roForm && roSubmitBtn) {
+          roForm.addEventListener("submit", e => {
+            e.preventDefault();
+
+            const required = roForm.querySelectorAll("[required]");
+            let ok = true;
+
+            required.forEach(field => {
+              const isCheckbox = field.type === "checkbox";
+              const valid = isCheckbox ? field.checked : field.value.trim() !== "";
+              if (!valid) {
+                field.style.outline = "2px solid #fdf2e6";
+                field.style.boxShadow = "0 0 0 3px rgba(247,147,30,0.2)";
+                ok = false;
+              } else {
+                field.style.outline = "";
+                field.style.boxShadow = "";
+              }
+            });
+
+            if (!ok) {
+              alert("Please fill all required fields.");
+              return;
+            }
+
+            roSubmitBtn.disabled = true;
+            roSubmitBtn.textContent = "Sending...";
+
+            const data = {
+              name: roForm.name.value,
+              company: roForm.company.value,
+              email: roForm.email.value,
+              phone: roForm.phone.value,
+              service: roForm.service.value,
+              location: roForm.location.value,
+              message: roForm.message.value,
+              budget: roForm.budget.value,
+              contactPreference: roForm.contactPreference.value
+            };
+
+            const text = `New Quote Request:\n\nName: ${data.name}\nCompany: ${data.company}\nEmail: ${data.email}\nPhone: ${data.phone}\nService: ${data.service}\nLocation: ${data.location}\nBudget: ${data.budget}\nPreferred Contact: ${data.contactPreference}\n\nMessage:\n${data.message}`;
+            const whatsappUrl = `https://wa.me/918015620828?text=${encodeURIComponent(text)}`;
+            
+            try {
+              window.open(whatsappUrl, "_blank");
+              alert("Thank you! Your request has been sent. Opening WhatsApp...");
+              roForm.reset();
+              closeRequestModal();
+            } catch (err) {
+              alert("There was an error submitting your request. Please try again or contact us directly.");
+            } finally {
+              roSubmitBtn.disabled = false;
+              roSubmitBtn.textContent = "Submit Request";
+            }
+          });
+        }
+      }
+    })();
+  </script>
+
+</body>
+</html>

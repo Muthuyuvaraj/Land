@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =======================
+       PRIMARY SEO
+  ======================= -->
+  <title>Cartospatial Technologies | Land Surveying Services</title>
+
+  <meta name="description" content="Cartospatial Technologies provides professional land surveying, drone mapping, LiDAR scanning, DGPS surveys, photogrammetry, bathymetric studies, GIS mapping, and geospatial data processing. Delivering high-precision maps for construction, land development, and infrastructure projects." />
+
+  <meta name="keywords" content="land survey, drone mapping, LiDAR survey, DGPS survey, photogrammetry services, GIS mapping, bathymetric survey, geospatial services, topographic survey, Cartospatial Technologies" />
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.cartospatial.example/" />
+
+  <!-- =======================
+       OPEN GRAPH / SOCIAL
+  ======================= -->
+  <meta property="og:title" content="Cartospatial | Professional Land Surveying & Geospatial Services" />
+  <meta property="og:description" content="Expert land surveying and geospatial mapping — Drone, LiDAR, DGPS, Photogrammetry, GIS and Bathymetric surveys with high accuracy and fast deliverables." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.cartospatial.example/" />
+  <meta property="og:image" content="https://www.cartospatial.example/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cartospatial | Land Surveying, Drone & LiDAR Services" />
+  <meta name="twitter:description" content="Precision mapping solutions using Drone surveys, LiDAR, DGPS and GIS mapping for infrastructure and land development." />
+  <meta name="twitter:image" content="https://www.cartospatial.example/og-image.jpg" />
+
+  <!-- =======================
+       PERFORMANCE
+  ======================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=drone" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+
+  <!-- =======================
+       STRUCTURED DATA (SEO)
+  ======================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Cartospatial Technologies",
+    "url": "https://www.cartospatial.example/",
+    "logo": "https://www.cartospatial.example/logo.png",
+    "image": "https://www.cartospatial.example/office.jpg",
+    "telephone": "+91 8015620828",
+    "email": "cartospatialtechnologies@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No: 114, Kamalar Street, Darasuram",
+      "addressLocality": "Kumbakonam",
+      "postalCode": "612702",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://www.facebook.com/cartospatial",
+      "https://www.linkedin.com/company/cartospatial"
+    ],
+    "description": "Professional land surveying and geospatial services including drone mapping, LiDAR scanning, DGPS, photogrammetry, bathymetric surveys, GIS mapping and data processing.",
+    "serviceType": [
+      "Land Surveying",
+      "Drone Mapping",
+      "LiDAR Survey",
+      "DGPS Survey",
+      "Photogrammetry",
+      "Bathymetric Survey",
+      "GIS Mapping",
+      "Geospatial Data Processing"
+    ]
+  }
+  </script>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* =========================
+   REQUEST ONLINE FORM MODAL
+   ========================= */
+.request-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+
+  /* center dialog */
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  /* small padding around dialog */
+  padding: 24px 12px;
+
+  /* page behind stays fixed */
+  overflow: hidden;
+}
+
+.request-modal.open {
+  display: flex;
+}
+
+/* dark blurred background */
+.request-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 28, 52, 0.7);
+  backdrop-filter: blur(4px);
+}
+
+/* dialog */
+.request-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: min(640px, 100%);
+  max-height: calc(100vh - 64px);  /* internal scroll if content is tall */
+  overflow-y: auto;
+
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.45);
+  padding: 26px 28px 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* close button */
+.request-modal__close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+/* heading text */
+.request-modal__title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--dark);
+  margin: 0 26px 4px 0;
+}
+
+.request-modal__subtitle {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+/* form layout */
+.request-modal .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.request-modal .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.request-modal label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.request-modal input,
+.request-modal select,
+.request-modal textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 6px;
+  border: 1px solid #e7eaef;
+  background: #f6f7f9;
+  font-size: 14px;
+  color: #0c1a36;
+  outline: none;
+  resize: vertical;
+}
+
+.request-modal textarea {
+  min-height: 120px;
+}
+
+.request-modal .checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 10px 0 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.request-modal .btn-submit {
+  display: inline-block;
+  background: var(--brand);
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.request-modal .btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.request-modal__helper {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* mobile tweaks */
+@media (max-width: 640px) {
+  .request-modal {
+    padding: 16px 10px;
+  }
+
+  .request-modal__dialog {
+    width: 100%;
+    max-height: calc(100vh - 32px);
+    padding: 22px 18px 24px;
+  }
+
+  .request-modal .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+  </style>
+</head>
+
+<body>
+<!-- =========================
+     TOP HEADER
+========================= -->
+<header class="top-header">
+  <div class="logo">
+    <img src="/assests/logo1.png" alt="logo">
+  </div>
+
+  <!-- now opens the online form modal -->
+  <button class="quote-btn js-open-request-form">Request a Quote</button>
+
+  <div class="contact-info">
+    <div class="contact-item">
+      <i class="fa-solid fa-phone"></i>
+      <div>
+        <strong>Call Now</strong><br>
+        <small>+91 8015620828</small>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-regular fa-envelope"></i>
+      <div>
+        <strong>Email</strong><br>
+        <small>cartospatialtechnologies@gmail.com</small>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <div>
+        <strong>Address</strong><br>
+        <small>No: 114 Darasuram, Kumbakonam</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<nav class="nav">
+  <div class="nav-container">
+    <div class="nav-left">
+      <img src="/assests/logo1.png" alt="">
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#home">HOME</a></li>
+
+      <li class="dropdown">
+        <span>PAGES</span>
+        <ul class="submenu">
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="/team.html">Team</a></li>
+          <!-- <li><a href="#">FAQ</a></li> -->
+        </ul>
+      </li>
+
+      <li class="dropdown">
+        <span>OUR SERVICES</span>
+        <ul class="submenu">
+          <li><a href="/pages/services/Totalstation.html">Total Station</a></li>
+          <li><a href="/pages/services/DGPS.html">DGPS</a></li>
+          <li><a href="/pages/services/Drone.html">Drone</a></li>
+          <li><a href="/pages/services/Photogrammetry.html">Photogrammetry</a></li>
+          <li><a href="/pages/services/Lidar.html">LiDAR</a></li>
+          <li><a href="/pages/services/Bathymetric.html">Bathymetric</a></li>
+          <li><a href="/pages/services/GIS.html">GIS</a></li>
+          <li><a href="/pages/services/Dataprocessing.html">Data Processing</a></li>
+        </ul>
+      </li>
+
+      <li><a href="/pages/project/project.html">PROJECTS</a></li>
+      <!-- <li><a href="#">BLOG</a></li> -->
+      <li><a href="/pages/contact/contact.html">CONTACT US</a></li>
+    </ul>
+
+    <div class="nav-icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-brands fa-facebook-f"></i>
+    </div>
+
+    <button class="hamburger" aria-label="Open navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</nav>
+
+<div class="panel-overlay"></div>
+
+<!-- =========================
+     MOBILE SLIDE PANEL
+========================= -->
+<aside class="mobile-panel">
+  <button class="close-panel" aria-label="Close navigation">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+
+  <ul class="mobile-menu">
+    <li><a href="#home">HOME</a></li>
+
+    <li class="m-dropdown">
+      <button class="m-trigger" type="button">
+        PAGES <span class="toggle">+</span>
+      </button>
+      <ul class="m-submenu">
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="/team.html">Team</a></li>
+        <!-- <li><a href="#">FAQ</a></li> -->
+      </ul>
+    </li>
+
+    <li class="m-dropdown">
+      <button class="m-trigger" type="button">
+        OUR SERVICES <span class="toggle">+</span>
+      </button>
+      <ul class="m-submenu">
+        <li><a href="/pages/services/Totalstation.html">Total Station</a></li>
+        <li><a href="/pages/services/DGPS.html">DGPS</a></li>
+        <li><a href="/pages/services/Drone.html">Drone</a></li>
+        <li><a href="/pages/services/Photogrammetry.html">Photogrammetry</a></li>
+        <li><a href="/pages/services/Lidar.html">LiDAR</a></li>
+        <li><a href="/pages/services/Bathymetric.html">Bathymetric</a></li>
+        <li><a href="/pages/services/GIS.html">GIS</a></li>
+        <li><a href="/pages/services/Dataprocessing.html">Data Processing</a></li>
+      </ul>
+    </li>
+
+    <li><a href="/pages/project/project.html">PROJECTS</a></li>
+    <!-- <li><a href="#">BLOG</a></li> -->
+    <li><a href="/pages/contact/contact.html">CONTACT US</a></li>
+  </ul>
+</aside>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="overlay">
+    <h1>
+      Mapping Possibilities Into Precision <br />
+      <span></span>
+    </h1>
+    <p class="hero-description">
+      Professional land surveying and geospatial mapping services — Total Station, DGPS,
+      Drone, and LiDAR surveys for precise, data-driven results.
+    </p>
+    <div class="hero-buttons">
+      <a href="#about" class="btn orange" aria-label="Learn more about Cartospatial">About Us</a>
+      <a href="./pages/contact/contact.html" class="btn white" aria-label="Get in touch with Cartospatial">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY CHOOSE US ========== -->
+<section class="why-choose-us" id="why-us" aria-labelledby="why-title">
+  <div class="container">
+    <div class="why-header">
+      <div class="why-head-left">
+        <p class="subtitle">WHY CHOOSE US</p>
+        <h2 class="title" id="why-title">We Help You to Build<br>Everything You Need</h2>
+      </div>
+      <div class="why-head-right">
+        <button class="about-btn" type="button" onclick="location.href='#about'">About Us</button>
+      </div>
+    </div>
+
+    <div class="features">
+      <article class="feature-box" aria-label="Our Vision and Mission">
+        <div class="icon-circle" aria-hidden="true"><i class="fa-solid fa-drafting-compass"></i></div>
+        <h3>Our Vision &amp; Mission</h3>
+        <p>
+          We redefine surveying and geospatial excellence through innovation, precision,
+          and reliability. Our mission is to empower infrastructure with accurate and
+          data-driven spatial intelligence that supports sustainable development and smart decisions.
+        </p>
+      </article>
+
+      <article class="feature-box" aria-label="Client Satisfaction">
+        <div class="icon-circle" aria-hidden="true"><i class="fa-solid fa-users"></i></div>
+        <h3>Client Satisfaction</h3>
+        <p>
+          Every project begins with our clients' trust. We focus on accuracy, transparency,
+          and timely delivery — ensuring results that exceed expectations while maintaining
+          long-term relationships built on reliability and communication.
+        </p>
+      </article>
+
+      <article class="feature-box" aria-label="Project Planning">
+        <div class="icon-circle" aria-hidden="true"><i class="fa-solid fa-project-diagram"></i></div>
+        <h3>Project Planning</h3>
+        <p>
+          Smart planning and precise data are the foundation of success. Our experts integrate
+          advanced geospatial analytics and tailored solutions to transform ideas into executed,
+          measurable outcomes — helping projects stay on time and budget.
+        </p>
+      </article>
+
+      <article class="feature-box" aria-label="Comprehensive Survey Solutions">
+        <div class="icon-circle" aria-hidden="true"><i class="fa-solid fa-toolbox"></i></div>
+        <h3>Comprehensive Survey Solutions</h3>
+        <p>
+          From drone and DGPS to LiDAR and GIS mapping, we offer end-to-end land surveying solutions
+          that enable smarter, faster, and more efficient project development across infrastructure,
+          environment, and urban planning sectors.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about-us" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="subtitle">ABOUT US</p>
+        <h2 id="about-title" class="title">
+          Ready to deliver smarter, sharper, and more precise mapping solutions than ever before
+        </h2>
+        <p class="eyebrow">Precision mapping • LiDAR • Drone photogrammetry • DGPS • GIS</p>
+        <p class="highlight">
+          At <strong>Cartospatial Technologies</strong> we transform raw geography into actionable intelligence.
+          Using topographic surveying, LiDAR, drone photogrammetry and DGPS workflows, we deliver accurate,
+          timely and future-ready geospatial products that empower infrastructure, environment and development projects.
+        </p>
+        <p class="description">
+          Whether for infrastructure, land development, environment, or smart city initiatives, our mission is to
+          make every project stronger and smarter — grounded in rigorous data quality, clear reporting and efficient delivery.
+        </p>
+        <div class="about-actions">
+          <a href="/pages/about.html" class="btn read-btn" aria-label="Read more about Cartospatial">Read More</a>
+          <a href="/pages/contact/contact.html" class="btn outline-btn" aria-label="Contact Cartospatial">Contact Us</a>
+        </div>
+      </div>
+
+      <figure class="about-media">
+        <img src="./assests/aboutus.jpg"
+             alt="Team of surveyors reviewing topographic maps and drone data in the field"
+             width="800" height="520" class="about-image" />
+        <figcaption class="sr-only">Cartospatial field survey team</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES (Swiper) ========== -->
+<section id="services" style="padding:70px 0; background:#071c34;">
+
+  <!-- Section Heading -->
+  <div style="text-align:center; margin-bottom:50px;">
+    <p style="color:#f9a11b; font-size:14px; letter-spacing:2px; font-weight:700; margin:0;">
+      OUR SERVICES
+    </p>
+    <h2 style="color:#fff; font-size:38px; font-weight:800; margin-top:12px;">
+      High Quality Construction Services You Needed
+    </h2>
+  </div>
+
+  <!-- Swiper -->
+  <div class="swiper myServicesSwiper" 
+       style="width:100%; max-width:1200px; margin:auto; padding-bottom:60px;">
+
+    <div class="swiper-wrapper" style="display:flex; align-items:stretch;">
+
+
+      <!-- 1 — Total Station Survey -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/totalstation.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-ruler"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">Total Station Survey</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              High-accuracy boundary and topographic mapping.
+            </p>
+            <a href="./pages/services/Totalstation.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 2 — Drone Survey -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/Drone_survey.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <span class="material-symbols-outlined">drone</span>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">Drone Survey</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              High-resolution aerial mapping & 3D model generation.
+            </p>
+            <a href="./pages/services/Drone.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 3 — DGPS Survey -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/DGPS_survey.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-location-crosshairs"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">DGPS Survey</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              Centimeter-level accuracy for land and alignment studies.
+            </p>
+            <a href="./pages/services/DGPS.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 4 — Photogrammetry -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/Photogrammetry.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-camera"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">Photogrammetry</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              Accurate 3D terrain models created from aerial imagery.
+            </p>
+            <a href="./pages/services/Photogrammetry.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 5 — LiDAR Survey -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/Lidar_survey.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">LiDAR Survey</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              High-density point cloud mapping for terrain studies.
+            </p>
+            <a href="./pages/services/Lidar.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 6 — Bathymetric Survey -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/Bathymetric_survey.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-water"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">Bathymetric Survey</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              Underwater depth & seabed mapping using sonar.
+            </p>
+            <a href="./pages/services/Bathymetric.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 7 — Data Processing -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/datapr.png" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-database"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">Data Processing</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              Cleaning, classification & 3D geospatial modeling.
+            </p>
+            <a href="./pages/services/Data_processing.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 8 — GIS Mapping -->
+      <div class="swiper-slide" style="display:flex; justify-content:center;">
+        <div style="width:100%; max-width:340px; background:white; border-radius:14px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.15); overflow:hidden; position:relative;">
+          
+          <img src="./assests/gis.jpg" 
+               style="width:100%; height:200px; object-fit:cover;">
+          
+          <div style="position:absolute; top:170px; left:20px; width:65px; height:65px;
+              background:#f9a11b; border-radius:50%; display:flex; align-items:center;
+              justify-content:center; color:#fff; font-size:26px; border:4px solid #fff;">
+            <i class="fa-solid fa-globe"></i>
+          </div>
+
+          <div style="padding:70px 25px 30px;">
+            <h3 style="font-size:20px; font-weight:700; color:#071c34;">GIS Mapping</h3>
+            <p style="color:#6b7280; font-size:14px; line-height:1.6;">
+              Spatial analysis, mapping & asset management.
+            </p>
+            <a href="./pages/services/GIS.html" 
+               style="color:#f9a11b; font-weight:700; text-decoration:none;">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="swiper-pagination"></div>
+
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS (unchanged) ========== -->
+<section class="testimonial-section">
+  <div class="containert">
+    <p class="section-subtitle">TESTIMONIALS</p>
+    <h2 class="section-title">What Clients Say</h2>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Testimonial 1 -->
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <div class="testimonial-text">
+              <p>The DGPS Survey for our 20 km irrigation canal was executed with exceptional accuracy. Cartospatial delivered reliable centimeter-level data even across tough terrain.</p>
+              <p>Their precision and professionalism made the project seamless.</p>
+            </div>
+
+            <h3 class="client-name">Subash Kannan</h3>
+
+            <!-- <div class="social-icons">
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div> -->
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <div class="testimonial-text">
+              <p>The drone topographical survey was fast, precise, and highly efficient. The high-resolution imagery and terrain models saved time and cost.</p>
+              <p>Cartospatial's team showed excellent technical skill and professionalism.</p>
+            </div>
+
+            <h3 class="client-name">Arhan Hameed</h3>
+
+            <!-- <div class="social-icons">
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div> -->
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <div class="testimonial-text">
+              <p>The LiDAR classification for our 30-acre site was extremely accurate and insightful. Their advanced processing produced detailed terrain and feature data.</p>
+              <p>A skilled team and a trusted partner for geospatial intelligence.</p>
+            </div>
+
+            <h3 class="client-name">Siraj Khoj</h3>
+
+            <!-- <div class="social-icons">
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div> -->
+          </div>
+        </div>
+
+      </div>
+      
+      <!-- Pagination dots -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- <script>
+var swiper = new Swiper(".myServicesSwiper", {
+  slidesPerView: 1.1,
+  spaceBetween: 20,
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+
+  breakpoints: {
+    640: {
+      slidesPerView: 2.2,
+      spaceBetween: 25,
+    },
+    1024: {
+      slidesPerView: 3,
+      spaceBetween: 30,
+    }
+  }
+});
+</script> -->
+
+
+<!-- =========================
+     REQUEST ONLINE FORM MODAL
+========================= -->
+<div class="request-modal" id="request-modal" aria-hidden="true">
+  <div class="request-modal__overlay"></div>
+
+  <div class="request-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle">
+    <button class="request-modal__close" aria-label="Close form">&times;</button>
+
+    <h2 id="requestModalTitle" class="request-modal__title">
+      Request a Project Quote
+    </h2>
+    <p class="request-modal__subtitle">
+      Share your land surveying or mapping requirements. We’ll get back via phone / WhatsApp with a tailored quote.
+    </p>
+
+    <form id="request-online-form" novalidate>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ro-name">Full Name <span class="req-star">*</span></label>
+          <input id="ro-name" name="name" type="text" placeholder="Your Name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="ro-company">Company / Organization (optional)</label>
+          <input id="ro-company" name="company" type="text" placeholder="Company name">
+        </div>
+
+        <div class="form-group">
+          <label for="ro-email">Email <span class="req-star">*</span></label>
+          <input id="ro-email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="ro-phone">Phone / WhatsApp <span class="req-star">*</span></label>
+          <input id="ro-phone" name="phone" type="text" placeholder="+91 XXXXX XXXXX" required>
+        </div>
+
+        <div class="form-group">
+          <label for="ro-service">Required Service <span class="req-star">*</span></label>
+          <select id="ro-service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Total Station Survey</option>
+            <option>DGPS Survey</option>
+            <option>Drone Mapping</option>
+            <option>LiDAR Survey</option>
+            <option>Bathymetric Survey</option>
+            <option>Photogrammetry</option>
+            <option>GIS / Data Processing</option>
+            <option>Others</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="ro-location">Site Location <span class="req-star">*</span></label>
+          <input id="ro-location" name="location" type="text" placeholder="City / Site location" required>
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-top:10px;">
+        <label for="ro-message">Project Details <span class="req-star">*</span></label>
+        <textarea id="ro-message" name="message" placeholder="Project type, area (in acres/sq.ft), timeline and any specific requirements" required></textarea>
+      </div>
+
+      <div class="form-grid" style="margin-top:8px;">
+        <div class="form-group">
+          <label for="ro-budget">Estimated Budget (optional)</label>
+          <input id="ro-budget" name="budget" type="text" placeholder="e.g. ₹50,000 - ₹2,00,000">
+        </div>
+        <div class="form-group">
+          <label for="ro-contact-pref">Preferred Contact <span class="req-star">*</span></label>
+          <select id="ro-contact-pref" name="contactPreference" required>
+            <option value="">Select</option>
+            <option value="phone">Phone Call</option>
+            <option value="whatsapp">WhatsApp</option>
+            <option value="email">Email</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="checkbox-row">
+        <input id="ro-accept" type="checkbox" required>
+        <label for="ro-accept">I agree to be contacted by Cartospatial Technologies via phone / WhatsApp / email.</label>
+      </div>
+
+      <button type="submit" class="btn-submit" id="ro-submit-btn">
+        Submit Request
+      </button>
+
+      <p class="request-modal__helper">
+        After submitting, we can also open WhatsApp with your enquiry pre-filled so you get an instant chat record.
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <div class="footer-logo">
+        <i class="fa-solid fa-helmet-safety"></i>
+        <h2>Cartospatial</h2>
+      </div>
+      <p>
+        We provide professional land surveying and geospatial solutions using
+        modern technologies such as Drone, LiDAR, and DGPS for precision mapping
+        and infrastructure excellence.
+      </p>
+      <h3 class="footer-phone">+91 8015620828</h3>
+      <!-- also opens modal -->
+      <a href="/pages/contact/contact.html" class="footer-btn js-open-request-form">REQUEST WITH ONLINE FORM</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="/pages/about.html">About</a></li>
+        <li><a href="./pages/services/Totalstation.html">Services</a></li>
+        <li><a href="./pages/project/project.html">Projects</a></li>
+        <li><a href="/pages/contact/contact.html">Contact</a></li>
+        <!-- <li><a href="/pages/contact/contact.html">Locations</a></li> -->
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i>No: 114, Kamalar street, Darasuram, Kumbakonam - 612702</li>
+        <li><i class="fa-solid fa-envelope"></i> cartospatialtechnologies@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> +91 8015620828</li>
+        <li><i class="fa-solid fa-headset"></i> +91 9843500114</li>
+      </ul>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Developed and Designed by <span>Muthu Yuvaraj</span></p>
+  </div>
+</footer>
+
+<!-- ========== JS: NAV + MODAL + WHATSAPP SUBMIT ========== -->
+<script>
+/* MOBILE NAV */
+const hamburger = document.querySelector(".hamburger");
+const panel = document.querySelector(".mobile-panel");
+const navOverlay = document.querySelector(".panel-overlay");
+const closeBtn = document.querySelector(".close-panel");
+
+if (hamburger && panel && navOverlay && closeBtn) {
+  const closePanel = () => {
+    panel.classList.remove("open");
+    navOverlay.classList.remove("show");
+    document.body.style.overflow = "auto";
+  };
+
+  hamburger.addEventListener("click", () => {
+    panel.classList.add("open");
+    navOverlay.classList.add("show");
+    document.body.style.overflow = "hidden";
+  });
+
+  closeBtn.addEventListener("click", closePanel);
+  navOverlay.addEventListener("click", closePanel);
+}
+
+/* MOBILE DROPDOWNS */
+document.querySelectorAll(".m-dropdown").forEach(drop => {
+  const trigger = drop.querySelector(".m-trigger");
+  const toggle = drop.querySelector(".toggle");
+  if (!trigger || !toggle) return;
+
+  trigger.addEventListener("click", e => {
+    e.preventDefault();
+    drop.classList.toggle("open");
+    toggle.textContent = drop.classList.contains("open") ? "−" : "+";
+  });
+});
+
+/* REQUEST ONLINE FORM MODAL + SUBMIT */
+const requestModal = document.getElementById("request-modal");
+if (requestModal) {
+  const requestOverlay = requestModal.querySelector(".request-modal__overlay");
+  const requestCloseBtn = requestModal.querySelector(".request-modal__close");
+
+  const openRequestModal = () => {
+    requestModal.classList.add("open");
+    requestModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  };
+
+  const closeRequestModal = () => {
+    requestModal.classList.remove("open");
+    requestModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+
+  document.querySelectorAll(".js-open-request-form").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.preventDefault();
+      openRequestModal();
+    });
+  });
+
+  requestOverlay.addEventListener("click", closeRequestModal);
+  requestCloseBtn.addEventListener("click", closeRequestModal);
+
+  window.addEventListener("keydown", e => {
+    if (e.key === "Escape" && requestModal.classList.contains("open")) {
+      closeRequestModal();
+    }
+  });
+
+  const roForm = document.getElementById("request-online-form");
+  const roSubmitBtn = document.getElementById("ro-submit-btn");
+
+  if (roForm && roSubmitBtn) {
+    roForm.addEventListener("submit", e => {
+      e.preventDefault();
+
+      const required = roForm.querySelectorAll("[required]");
+      let ok = true;
+
+      required.forEach(field => {
+        const isCheckbox = field.type === "checkbox";
+        const valid = isCheckbox ? field.checked : field.value.trim() !== "";
+        if (!valid) {
+          field.style.outline = "2px solid #fdf2e6";
+          field.style.boxShadow = "0 0 0 3px rgba(247,147,30,0.2)";
+          ok = false;
+        } else {
+          field.style.outline = "";
+          field.style.boxShadow = "";
+        }
+      });
+
+      if (!ok) {
+        alert("Please fill all required fields and accept the terms.");
+        return;
+      }
+
+      roSubmitBtn.disabled = true;
+      roSubmitBtn.textContent = "Sending...";
+
+      const data = {
+        name: roForm.name.value.trim(),
+        company: roForm.company.value.trim(),
+        email: roForm.email.value.trim(),
+        phone: roForm.phone.value.trim(),
+        service: roForm.service.value,
+        location: roForm.location.value.trim(),
+        message: roForm.message.value.trim(),
+        budget: roForm.budget.value.trim(),
+        contactPreference: roForm.contactPreference.value
+      };
+
+      try {
+        const ownerWhatsappNumber = "918015620828"; // without +
+        const waText =
+          `New enquiry from Cartospatial website%0A` +
+          `Name: ${data.name}%0A` +
+          `Company: ${data.company || "-"}%0A` +
+          `Email: ${data.email}%0A` +
+          `Phone: ${data.phone}%0A` +
+          `Service: ${data.service}%0A` +
+          `Location: ${data.location}%0A` +
+          `Budget: ${data.budget || "-"}%0A` +
+          `Pref Contact: ${data.contactPreference}%0A%0A` +
+          `Project Details:%0A${encodeURIComponent(data.message)}`;
+
+        window.open(`https://wa.me/${ownerWhatsappNumber}?text=${waText}`, "_blank");
+
+        alert("Thank you! Your request has been captured. We will contact you shortly.");
+        roForm.reset();
+        closeRequestModal();
+      } catch (err) {
+        console.error("Error submitting request:", err);
+        alert("There was an error submitting your request. Please try again or contact us directly.");
+      } finally {
+        roSubmitBtn.disabled = false;
+        roSubmitBtn.textContent = "Submit Request";
+      }
+    });
+  }
+}
+</script>
+
+<!-- your extra JS file if needed -->
+<script src="/script.js"></script>
+</body>
+</html>
